@@ -1,4 +1,4 @@
-# How to create a custom command?
+
 All commands must extend abstract class `Command` [Source code](https://github.com/AppLoidx/Java-xCore-Commander/blob/master/src/xcore/commander/commands/Command.java)
 
 The main elements are the commandName field and the exec() method.
