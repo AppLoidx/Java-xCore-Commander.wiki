@@ -23,3 +23,5 @@ Then the simplest command:
     }
 
 See source code [weather command example](https://github.com/AppLoidx/Java-xCore-Commander/blob/master/src/xcore/commander/commands/Weather.java) or [another example](https://github.com/AppLoidx/Java-xCore-Commander/blob/master/src/xcore/commander/commands/Example.java)
+
+See also: [How to add command?](https://github.com/AppLoidx/Java-xCore-Commander/wiki/How-to-add-Command%3F)
